@@ -2182,7 +2182,7 @@
 #define ts_show_wbo_canbus_index true
 #define ts_show_wbo_canbus_set_index true
 #define ts_show_wbo_canbus_set_type false
-#define TS_SIGNATURE "rusEFI main.2027.01.01.dexauto.3542703008"
+#define TS_SIGNATURE "rusEFI main.2027.01.02.dexauto.3542703008"
 #define TS_SIMULATE_CAN '>'
 #define TS_SIMULATE_CAN_char >
 #define TS_TEST_COMMAND 't'
